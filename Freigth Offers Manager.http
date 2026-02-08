@@ -1,0 +1,6 @@
+@Freigth_Offers_Manager_HostAddress = http://localhost:5035
+
+GET {{Freigth_Offers_Manager_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
